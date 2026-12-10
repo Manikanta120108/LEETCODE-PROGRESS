@@ -6,7 +6,7 @@ class Solution(object):
         :rtype: int
         """
         l = []
-        for i in range(1, 2500):
+        for i in range(1, max(arr)+k+1):
             if i not in arr:
                 l.append(i)
         return l[k-1]
